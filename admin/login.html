@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Admin Login | FluentWay Academy</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/navbar.css">
+  <link rel="stylesheet" href="../css/forms.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container">
+      <a class="brand" href="../index.html"><img class="brand-logo" src="../assets/images/logo.png" alt="FluentWay Academy"></a>
+    </nav>
+  </header>
+  <main class="auth-page">
+    <section class="auth-wrap account-layout">
+      <aside class="account-promo">
+        <a class="registration-back" href="../index.html">← Back to website</a>
+        <span class="section-label light">Administration</span>
+        <h2>FluentWay management portal</h2>
+        <p>Access the academy administration preview and management screens.</p>
+      </aside>
+      <form class="auth-card account-card" id="admin-login-form" novalidate>
+        <span class="section-label">Secure Area</span>
+        <h1>Admin login</h1>
+        <p class="registration-intro">Enter your academy administrator credentials.</p>
+        <div class="form-grid single">
+          <label>Email Address<input type="email" name="email" autocomplete="username" placeholder="admin@fluentway.com" required></label>
+          <label>Password<input type="password" name="password" autocomplete="current-password" placeholder="Enter password" required></label>
+        </div>
+        <button class="btn btn-primary" type="submit">Open Admin Dashboard <span>→</span></button>
+        <p class="form-status" id="admin-login-status" role="status"></p>
+      </form>
+    </section>
+  </main>
+  <script>
+    document.getElementById("admin-login-form").addEventListener("submit", function (event) {
+      event.preventDefault();
+      const form = event.currentTarget;
+      if (!form.checkValidity()) {
+        form.reportValidity();
+        return;
+      }
+      const status = document.getElementById("admin-login-status");
+      status.textContent = "Opening the administration preview...";
+      status.className = "form-status info";
+      sessionStorage.setItem("fluentwayAdminPreview", "true");
+      setTimeout(() => { location.href = "dashboard.html"; }, 300);
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Student Registration | FluentWay Academy</title><link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/navbar.css"><link rel="stylesheet" href="css/forms.css"><link rel="stylesheet" href="css/responsive.css"></head><body>
+<header class="site-header"><nav class="navbar container"><a class="brand" href="index.html"><img class="brand-logo" src="assets/images/logo.png" alt="FluentWay Academy"></a><div class="nav-actions"><a class="btn btn-outline btn-small" href="login.html">Student Login</a></div></nav></header>
+<main class="auth-page">
+  <section class="auth-wrap registration-layout">
+    <aside class="registration-promo">
+      <a class="registration-back" href="index.html">← Back to website</a>
+      <span class="section-label light">Your learning journey</span>
+      <h2>Speak with confidence.</h2>
+      <p>Join practical online English classes designed for everyday conversation and career growth.</p>
+      <div class="registration-highlights">
+        <div><strong>7</strong><span>Learning programs</span></div>
+        <div><strong>Live</strong><span>Online classes</span></div>
+        <div><strong>1:1</strong><span>Guided practice</span></div>
+      </div>
+    </aside>
+    <form class="auth-card registration-card" id="registration-form" novalidate>
+      <span class="section-label">Student Registration</span>
+      <h1>Create your account</h1>
+      <p class="registration-intro">Complete your details and choose the course that matches your goal.</p>
+      <div class="form-grid">
+        <label>Full Name<input name="name" autocomplete="name" placeholder="Enter your full name" required></label>
+        <label>Mobile / WhatsApp<input name="phone" autocomplete="tel" placeholder="Enter mobile number" required></label>
+        <label>Email Address<input type="email" name="email" autocomplete="email" placeholder="name@example.com" required></label>
+        <label>Password<input type="password" name="password" minlength="6" placeholder="Minimum 6 characters" required></label>
+        <label>Age<input type="number" name="age" min="10" max="100" placeholder="Your age" required></label>
+        <label>City<input name="city" autocomplete="address-level2" placeholder="Your city" required></label>
+        <label class="full">Selected Course<select name="course" id="course-select" required><option value="">Choose a course</option><option>Beginner English</option><option>Intermediate English</option><option>Fluent English</option><option>Interview Skills</option><option>English Talk Class</option><option>Monthly Basic Class</option><option>10 Days Grammar Class</option></select></label>
+        <label class="full">Learning Preference<select name="preference" required><option value="">Choose your preference</option><option>Online Live</option><option>Weekend Batch</option><option>Evening Batch</option><option>Morning Batch</option></select></label>
+      </div>
+      <p class="form-note" id="registration-note">Create a Firebase project and add its web configuration before enabling live registration.</p>
+      <button class="btn btn-primary" type="submit">Create Student Account <span>→</span></button>
+      <p class="form-status" id="auth-status" role="status"></p>
+      <section class="enrollment-payment" id="payment-step" hidden>
+        <span class="section-label">Manual UPI payment</span>
+        <h2>Pay for your course</h2>
+        <p><strong id="payment-course"></strong> · <strong id="payment-amount"></strong></p>
+        <div class="upi-payment-details">
+          <p>UPI ID <strong id="upi-id">smartsankarsmart760-4@okicici</strong> <button class="upi-copy-button" id="copy-upi-id" type="button">Copy</button></p>
+          <p>Google Pay number <strong id="gpay-number"></strong></p>
+        </div>
+        <a class="btn btn-primary upi-pay-button" id="upi-pay-link" href="#">Open a UPI app to pay <span>→</span></a>
+        <p class="form-note">To pay by phone number, enter it in Google Pay. Confirm the recipient shown in your payment app before paying. After payment, enter the transaction reference below. Enrolment stays pending until the academy verifies it.</p>
+        <div class="form-grid single upi-reference-field">
+          <label for="upi-reference">UPI transaction reference / UTR
+            <input id="upi-reference" name="upi-reference" autocomplete="off" minlength="6" maxlength="64" pattern="[A-Za-z0-9-]+" placeholder="Enter the reference from your payment app">
+          </label>
+        </div>
+        <button class="btn btn-outline upi-submit-button" id="submit-upi-reference" type="button">Prepare Verification Email</button>
+        <p class="form-status" id="payment-status" role="status"></p>
+      </section>
+      <p class="auth-link">Already registered? <a href="login.html">Login here</a></p>
+    </form>
+  </section>
+</main>
+<script src="js/firebase-config.js"></script><script src="js/firebase-init.js"></script><script src="js/payment.js"></script><script src="js/registration.js"></script></body></html>

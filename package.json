@@ -1,0 +1,10 @@
+{
+  "name": "fluentway-academy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "FluentWay Academy English learning website",
+  "scripts": {
+    "start": "npx serve .",
+    "deploy": "firebase deploy"
+  }
+}

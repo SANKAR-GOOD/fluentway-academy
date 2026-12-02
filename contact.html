@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact FluentWay Academy about online spoken English courses and enrolment.">
+  <title>Contact | FluentWay Academy</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/homepage.css">
+  <link rel="stylesheet" href="css/forms.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="brand" href="index.html"><img class="brand-logo" src="assets/images/logo.png" alt="FluentWay Academy"></a>
+      <div class="nav-menu" id="contact-nav-menu">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="about.html">About</a>
+        <a class="nav-link" href="all-courses.html">Courses</a>
+        <a class="nav-link active" href="contact.html">Contact</a>
+      </div>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="contact-nav-menu" aria-label="Open navigation"><span></span><span></span><span></span></button>
+      <div class="nav-actions"><a class="btn btn-primary btn-small" href="registration.html">Join Now</a></div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="info-page-hero contact-page-hero">
+      <div class="container"><span class="section-label light">Contact FluentWay</span><h1>Let’s find the <span>right course for you.</span></h1><p>Share your learning goal and we’ll help you choose where to begin.</p></div>
+    </section>
+    <section class="section contact-section">
+      <div class="container contact-grid">
+        <div class="contact-copy">
+          <span class="section-label light">Get in Touch</span>
+          <h2>We’re happy to help.</h2>
+          <p>Ask us about course levels, class schedules or getting started with online learning.</p>
+          <div class="contact-methods">
+            <a class="contact-method" href="mailto:760sankar@gmail.com"><span class="contact-method-icon">@</span><span><small>Email us</small><strong>760sankar@gmail.com</strong></span><b>↗</b></a>
+            <div class="contact-method"><span class="contact-method-icon">◎</span><span><small>Class format</small><strong>Live online classes</strong></span></div>
+            <div class="contact-method"><span class="contact-method-icon">↗</span><span><small>Meeting platforms</small><strong>Google Meet or Zoom</strong></span></div>
+          </div>
+          <p class="contact-note">Complete the form and include your preferred learning time so we can guide you better.</p>
+        </div>
+        <form class="enquiry-form contact-form" id="enquiry-form" novalidate>
+          <span class="section-label">Student Enquiry</span><h3>Tell us about your goals</h3><p class="contact-form-intro">Fields marked with * are required.</p>
+          <div class="form-grid">
+            <label>Student Name *<input name="name" autocomplete="name" placeholder="Your full name" required></label>
+            <label>WhatsApp Number *<input type="tel" name="phone" autocomplete="tel" placeholder="Your phone number" required></label>
+            <label>Email Address *<input type="email" name="email" autocomplete="email" placeholder="name@example.com" required></label>
+            <label>Age *<input type="number" name="age" min="10" max="100" placeholder="Your age" required></label>
+            <label>City *<input name="city" autocomplete="address-level2" placeholder="Your city" required></label>
+            <label>Course Interested In *
+              <select name="course" required><option value="">Select a course</option><option>Beginner English</option><option>Intermediate English</option><option>Fluent English</option><option>Interview Skills</option><option>English Talk Class</option><option>Monthly Basic Class</option><option>10 Days Grammar Class</option></select>
+            </label>
+            <label class="full">Preferred Learning Time *
+              <select name="time" required><option value="">Choose a preferred time</option><option>Morning</option><option>Afternoon</option><option>Evening</option><option>Weekend</option></select>
+            </label>
+            <label class="full">Message<textarea name="message" rows="4" placeholder="What would you like to improve?"></textarea></label>
+          </div>
+          <p class="form-note">Preview only: this form opens an email draft; it does not send automatically.</p>
+          <button class="btn btn-primary" type="submit">Send Enquiry <span>→</span></button>
+          <p class="form-status" id="form-status" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-bottom"><p>© <span id="year"></span> FluentWay Academy. All rights reserved.</p><div><a href="privacy-policy.html">Privacy Policy</a><a href="terms-and-conditions.html">Terms & Conditions</a></div></div></footer>
+  <script src="js/firebase-config.js"></script>
+  <script src="js/firebase-init.js"></script>
+  <script src="js/enquiry.js"></script>
+  <script src="js/navigation.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
